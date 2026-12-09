@@ -6,7 +6,7 @@ An AI agent that replies to new enquiries instantly, asks the right questions an
   var m = document.getElementById('msg');
   var s = document.getElementById('s');
   // Replace YOUR_FORM_ID with your actual endpoint ID
-v "https://formspree.io/f/mbgydlpb"
+var = https://formspree.io/f/mbgydlpb'
 
   function say(t) { m.textContent = t; }
 
